@@ -1,0 +1,991 @@
+#EXTM3U
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: PULAAGU" tvg-logo="https://i.imgur.com/62xE5GD.png" group-title="FRANCE JEUNESSE",FR: PULAAGU
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/134636
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ PITCHOUN (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/pitchoun-tv-fr.png" group-title="FRANCE JEUNESSE",ᶠʰᵈ PITCHOUN (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141408
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="disneyjunior.fr" tvg-name="ᴴᴰ DISNEY JUNIOR (FR)" tvg-logo="https://1000logos.net/wp-content/uploads/2022/01/Disney-Junior-Logo.jpg" group-title="FRANCE JEUNESSE",ᴴᴰ DISNEY JUNIOR (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/9502
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="disneyjunior.fr" tvg-name="ˢᴰ DISNEY JUNIOR (FR)" tvg-logo="https://1000logos.net/wp-content/uploads/2022/01/Disney-Junior-Logo.jpg" group-title="FRANCE JEUNESSE",ˢᴰ DISNEY JUNIOR (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/716
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="disneychannel.fr" tvg-name="ᴴᴰ⁺ DISNEY CHANNEL (FR)" tvg-logo="https://www.freepnglogos.com/uploads/disney-channel-png-logo/disney-channel-logo-png-symbol-2.png" group-title="FRANCE JEUNESSE",ᴴᴰ⁺ DISNEY CHANNEL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/348
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="disneychannel.fr" tvg-name="ˢᴰ DISNEY CHANNEL (FR)" tvg-logo="https://www.freepnglogos.com/uploads/disney-channel-png-logo/disney-channel-logo-png-symbol-2.png" group-title="FRANCE JEUNESSE",ˢᴰ DISNEY CHANNEL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/327
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="01tv.fr" tvg-name="ᴴᴰ DISNEY + (FR)" tvg-logo="https://e7.pngegg.com/pngimages/168/253/png-clipart-disney-logo-tech-companies.png" group-title="FRANCE JEUNESSE",ᴴᴰ DISNEY + (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/3154
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="01tv.fr" tvg-name="ᴴᴰ CARTOONITO (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/cartoonito-it.png" group-title="FRANCE JEUNESSE",ᴴᴰ CARTOONITO (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/717
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="nickelodeon.fr" tvg-name="ᴴᴰ⁺ NICKELODEON (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/1280px-Nickelodeon_2023_logo_%28outline%29.svg.png" group-title="FRANCE JEUNESSE",ᴴᴰ⁺ NICKELODEON (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/25818
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="nickelodeon.fr" tvg-name="ᴴᴰ NICKELODEON (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/1280px-Nickelodeon_2023_logo_%28outline%29.svg.png" group-title="FRANCE JEUNESSE",ᴴᴰ NICKELODEON (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/2101
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="nickjr.fr" tvg-name="ᴴᴰ NICKELODEON JUNIOR (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/1200px-Nickelodeon_Junior.png" group-title="FRANCE JEUNESSE",ᴴᴰ NICKELODEON JUNIOR (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/993
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="nickelodeonteen.fr" tvg-name="ᴴᴰ NICKELODEON 4 TEEN (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/archive/a/a9/20141120205038%21Nickelodeon_4Teen.png" group-title="FRANCE JEUNESSE",ᴴᴰ NICKELODEON 4 TEEN (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10608
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="mangas.fr" tvg-name="ᴴᴰ⁺ MANGAS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/9/96/Logo-mangaschaine2022.png" group-title="FRANCE JEUNESSE",ᴴᴰ⁺ MANGAS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/329
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="mangas.fr" tvg-name="ˢᴰ MANGAS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/9/96/Logo-mangaschaine2022.png" group-title="FRANCE JEUNESSE",ˢᴰ MANGAS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/714
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="boomerang.fr" tvg-name="ᴴᴰ BOOMERANG FRANCE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Boomerang_tv_logo.png/607px-Boomerang_tv_logo.png" group-title="FRANCE JEUNESSE",ᴴᴰ BOOMERANG FRANCE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/365
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="boomerang.fr" tvg-name="ˢᴰ BOOMERANG FRANCE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Boomerang_tv_logo.png/607px-Boomerang_tv_logo.png" group-title="FRANCE JEUNESSE",ˢᴰ BOOMERANG FRANCE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/9504
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cartoonnetwork.fr" tvg-name="ᴴᴰ CARTOON NETWORK (FR)" tvg-logo="https://1000logos.net/wp-content/uploads/2016/10/Cartoon-Network-logo.jpg" group-title="FRANCE JEUNESSE",ᴴᴰ CARTOON NETWORK (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/25825
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tiji.fr" tvg-name="ᴴᴰ TIJI (FR)" tvg-logo="https://www.dafont.com/forum/attach/orig/1/1/1160370.jpg" group-title="FRANCE JEUNESSE",ᴴᴰ TIJI (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10666
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="gulli.fr" tvg-name="ᴴᴰ GULLI (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/1/11/Logo_de_Gulli.fr_%28r%C3%A9cent%29.jpg" group-title="FRANCE JEUNESSE",ᴴᴰ GULLI (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/337
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="boing.fr" tvg-name="ᴴᴰ BOING (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8c/Logo_Boing.png" group-title="FRANCE JEUNESSE",ᴴᴰ BOING (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/707
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="boing.fr" tvg-name="FR: BOING" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8c/Logo_Boing.png" group-title="FRANCE JEUNESSE",FR: BOING
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/7317
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="piwi.fr" tvg-name="ᴴᴰ PIWI + (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/6/6e/Piwi%2B_logo_2011.png" group-title="FRANCE JEUNESSE",ᴴᴰ PIWI + (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/708
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="teletoonplus.fr" tvg-name="ˢᴰ TELETOON (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/f/fb/Logo_Teletoon.svg/1280px-Logo_Teletoon.svg.png" group-title="FRANCE JEUNESSE",ˢᴰ TELETOON (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/710
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalj.fr" tvg-name="ᴴᴰ CANAL J (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/5/5a/Canal_J_logo_2009.png" group-title="FRANCE JEUNESSE",ᴴᴰ CANAL J (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/711
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="gameone.fr" tvg-name="FR: GAME ONE" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/d/d2/Game_One_%282006%29_Logo.svg/2560px-Game_One_%282006%29_Logo.svg.png" group-title="FRANCE JEUNESSE",FR: GAME ONE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/5056
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="toonami.fr" tvg-name="ᴴᴰ TOONAMI (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/Toonami_2004_logo.png" group-title="FRANCE JEUNESSE",ᴴᴰ TOONAMI (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8888
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="jone.fr" tvg-name="ᴴᴰ J-ONE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/6d/J-One.svg/1280px-J-One.svg.png" group-title="FRANCE JEUNESSE",ᴴᴰ J-ONE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10563
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="jone.fr" tvg-name="ˢᴰ J-ONE (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/j-one-fr.png" group-title="FRANCE JEUNESSE",ˢᴰ J-ONE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/167981
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="babytv.fr" tvg-name="ᴴᴰ BABY TV (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/4/45/BabyTV.png" group-title="FRANCE JEUNESSE",ᴴᴰ BABY TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/39970
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ GULLI (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/gulli-fr.png" group-title="FRANCE JEUNESSE",ˢᴰ GULLI (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/143719
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ JELLYTOON [STV+] FR" tvg-logo="https://s9.gifyu.com/images/SZoKS.png" group-title="FRANCE JEUNESSE",ᴴᴰ JELLYTOON [STV+] FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172163
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ DUCK TV (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/duck-tv-rs.png" group-title="FRANCE JEUNESSE",ᶠʰᵈ DUCK TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172157
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ Yu-Gi-Oh! [STV+] FR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/yu-gi-oh-vod.png" group-title="FRANCE JEUNESSE",ᴴᴰ Yu-Gi-Oh! [STV+] FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172156
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CAILLOU[STV+] (FR)" tvg-logo="https://s12.gifyu.com/images/SV3bq.png" group-title="FRANCE JEUNESSE",ᴴᴰ CAILLOU[STV+] (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/183976
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ GULLI PRIME (FR)" tvg-logo="https://s9.gifyu.com/images/SZbFh.png" group-title="FRANCE JEUNESSE",ᶠʰᵈ GULLI PRIME (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/183968
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ Dog & Cat TV (FR)" tvg-logo="https://i.imgur.com/vq3OsnL.png" group-title="FRANCE JEUNESSE",ᴴᴰ Dog & Cat TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/197150
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Yu Gi Oh ! HD" tvg-logo="https://i.imgur.com/QBIUoz5.png" group-title="FRANCE JEUNESSE",[FR] Yu Gi Oh ! HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208008
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ VOX AFRICA (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/voxafrica-uk.png" group-title="FRANCE MUSIC",ᴴᴰ VOX AFRICA (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141368
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="mcm.fr" tvg-name="ᴴᴰ MCM TV (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/a/ab/MCM_logo_2017.svg/1200px-MCM_logo_2017.svg.png" group-title="FRANCE MUSIC",ᴴᴰ MCM TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/7320
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="m6music.fr" tvg-name="ˢᴰ M6 MUSIC (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/3/3b/M6_Music_2018.png" group-title="FRANCE MUSIC",ˢᴰ M6 MUSIC (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/4909
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="mtv.fr" tvg-name="ᴴᴰ MTV (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/MTV_Logo.svg/2560px-MTV_Logo.svg.png" group-title="FRANCE MUSIC",ᴴᴰ MTV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/5154
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="mtvhitsfrance.fr" tvg-name="ᴴᴰ MTV HITS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/MTV_HITS_logo.svg/1200px-MTV_HITS_logo.svg.png" group-title="FRANCE MUSIC",ᴴᴰ MTV HITS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/5151
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="MTVBSE" tvg-name="ᴴᴰ MTV DANCE (FR)" tvg-logo="s:1:/images/CcxfNNn3gk2IkK0ZZLJTRMtKNabTmgtWnkC1biLhWsistR63p9KRRTr6DDjmpd3J.png" group-title="FRANCE MUSIC",ᴴᴰ MTV DANCE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/11946
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="MTVROC" tvg-name="ᴴᴰ MTV ROCKS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/MTV_Rocks_2017_logo.svg/langfr-200px-MTV_Rocks_2017_logo.svg.png" group-title="FRANCE MUSIC",ᴴᴰ MTV ROCKS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/85229
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="nrj12.fr" tvg-name="ᴴᴰ NRJ12 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/3/3e/NRJ12_HD.png" group-title="FRANCE MUSIC",ᴴᴰ NRJ12 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/679
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cstar.fr" tvg-name="ᴴᴰ CSTAR (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/Cstar-logo.jpg" group-title="FRANCE MUSIC",ᴴᴰ CSTAR (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/4907
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cstarhitsfrance.fr" tvg-name="ᴴᴰ CSTAR HITS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/CStar_Hits_France_logo.jpg/200px-CStar_Hits_France_logo.jpg" group-title="FRANCE MUSIC",ᴴᴰ CSTAR HITS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/59150
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="mcmtop.fr" tvg-name="ᴴᴰ MCM TOP (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/4b/MCM_Top_Logo.svg/1200px-MCM_Top_Logo.svg.png" group-title="FRANCE MUSIC",ᴴᴰ MCM TOP (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/7319
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="nrjhits.fr" tvg-name="ᴴᴰ NRJ HITS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/36/NRJ_Hits_2017.svg/1200px-NRJ_Hits_2017.svg.png" group-title="FRANCE MUSIC",ᴴᴰ NRJ HITS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/7322
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rfmtv.fr" tvg-name="ᴴᴰ RFM TV (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/1/19/RFM_logo_2011.png" group-title="FRANCE MUSIC",ᴴᴰ RFM TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8902
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ TRAVEL CHANNEL (FR)" tvg-logo="https://i.imgur.com/7IxDYvM.png" group-title="FRANCE MUSIC",ᴴᴰ TRAVEL CHANNEL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10603
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="traceurban.fr" tvg-name="ᴴᴰ TRACE URBAN (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/5f/Tracecaribbean2022.png/150px-Tracecaribbean2022.png" group-title="FRANCE MUSIC",ᴴᴰ TRACE URBAN (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/4910
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tracetropical.fr" tvg-name="ᴴᴰ TRACE TROPICAL (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/5f/Tracecaribbean2022.png/150px-Tracecaribbean2022.png" group-title="FRANCE MUSIC",ᴴᴰ TRACE TROPICAL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/7326
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="traceafrica.fr" tvg-name="ᴴᴰ TRACE AFRICA (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/c/c6/Traceafrica2022.png/150px-Traceafrica2022.png" group-title="FRANCE MUSIC",ᴴᴰ TRACE AFRICA (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8889
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tracecaribbean.fr" tvg-name="ᴴᴰ TRACE GOSPEL (FR)" tvg-logo="s:1:/images/kh8ZGHl0nE9kf-htFugGFyC4Y8f-D935WqCiSAhxJlHzwcS2L0jfNoEFMfrSdYYpCDfUgLlqkgDNaUO38FVfvQ.png" group-title="FRANCE MUSIC",ᴴᴰ TRACE GOSPEL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8890
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="mezzo.fr" tvg-name="ᴴᴰ MEZZO (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Logo_Mezzo_%282023%29.svg/langfr-150px-Logo_Mezzo_%282023%29.svg.png" group-title="FRANCE MUSIC",ᴴᴰ MEZZO (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10561
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="TAYITI" tvg-name="ᴴᴰ TRACE AYITI (FR)" tvg-logo="s:1:/images/kh8ZGHl0nE9kf-htFugGF4xishl8PzXWcwNrnFl3B7I7bVbI9G8KpcjE1iFu0pmF6gnxKuv3rhBnOX7UG2e8bw.png" group-title="FRANCE MUSIC",ᴴᴰ TRACE AYITI (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8895
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="TVANILL" tvg-name="ᴴᴰ TRACE VANILLA (FR)" tvg-logo="s:1:/images/CcxfNNn3gk2IkK0ZZLJTRC3h_1QwAwrdYb7i4VdDNqXxZjJmLMWGe6gZehoekx7G.png" group-title="FRANCE MUSIC",ᴴᴰ TRACE VANILLA (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/59550
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="melody.fr" tvg-name="ᴴᴰ MELODY (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Melody_logo_2013.png/250px-Melody_logo_2013.png" group-title="FRANCE MUSIC",ᴴᴰ MELODY (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10606
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ M6 MUSIC (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/m6-music-fr.png" group-title="FRANCE MUSIC",ᴴᴰ M6 MUSIC (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/143721
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="mezzolive.fr" tvg-name="ᴴᴰ MEZZO LIVE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Logo_Mezzo_%282023%29.svg/langfr-150px-Logo_Mezzo_%282023%29.svg.png" group-title="FRANCE MUSIC",ᴴᴰ MEZZO LIVE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10607
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tracetoca.fr" tvg-name="ᴴᴰ TRACE KITOKO (FR)" tvg-logo="s:1:/images/kh8ZGHl0nE9kf-htFugGF4xishl8PzXWcwNrnFl3B7I-Le5SjxE4MYc1b36FTO8CCVmIivnbu3q-zSJrFi1xtw.png" group-title="FRANCE MUSIC",ᴴᴰ TRACE KITOKO (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/59552
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tracelatina.fr" tvg-name="ᴴᴰ TRACE LATINA (FR)" tvg-logo="s:1:/images/kh8ZGHl0nE9kf-htFugGF4xishl8PzXWcwNrnFl3B7IcEZ6LJtjdKAyndEzzXd0oPB0jrG9GQhKo_pG2Tem9uA.png" group-title="FRANCE MUSIC",ᴴᴰ TRACE LATINA (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/59553
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ TRAVELXP [STV+] FR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/travelxp-in.png" group-title="FRANCE MUSIC",ᴴᴰ TRAVELXP [STV+] FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172161
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ VEVO POP [STV+] FR" tvg-logo="https://s12.gifyu.com/images/SZoH2.png" group-title="FRANCE MUSIC",ᶠʰᵈ VEVO POP [STV+] FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172159
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ Vosges TV (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/VOM_logo_2022.svg/langfr-280px-VOM_logo_2022.svg.png" group-title="FRANCE MUSIC",ᴴᴰ Vosges TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/134607
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ⁺ TF1 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ⁺ TF1 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141337
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tf1.fr" tvg-name="ᶠʰᵈ TF1 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-fr.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ TF1 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/9508
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tf1.fr" tvg-name="ᴴᴰ TF1 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TF1 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/663
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tf1.fr" tvg-name="ˢᴰ TF1 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-fr.png" group-title="FRANCE GÉNÉRALISTE",ˢᴰ TF1 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/6313
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="⁻¹ᴴ TF1 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-fr.png" group-title="FRANCE GÉNÉRALISTE",⁻¹ᴴ TF1 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35127
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="⁻⁵ᴴ TF1 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-fr.png" group-title="FRANCE GÉNÉRALISTE",⁻⁵ᴴ TF1 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35128
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="m6.fr" tvg-name="ᶠʰᵈ M6 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/m6-fr.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ M6 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/9507
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="m6.fr" tvg-name="ᴴᴰ M6 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/m6-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ M6 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/331
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="m6.fr" tvg-name="ˢᴰ M6 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/m6-fr.png" group-title="FRANCE GÉNÉRALISTE",ˢᴰ M6 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/6314
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ M6+ (FR)" tvg-logo="https://assets-bundle.6cloud.fr/m6/24/svg-sprite/viewbox.svg#6play" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ M6+ (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/209664
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="⁻¹ᴴ M6 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/m6-fr.png" group-title="FRANCE GÉNÉRALISTE",⁻¹ᴴ M6 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35125
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="⁻⁵ᴴ  M6 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/m6-fr.png" group-title="FRANCE GÉNÉRALISTE",⁻⁵ᴴ  M6 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35126
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="6ter.fr" tvg-name="ᴴᴰ 6TER (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/6ter-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ 6TER (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/437
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="6ter.fr" tvg-name="ˢᴰ 6TER (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/6ter-fr.png" group-title="FRANCE GÉNÉRALISTE",ˢᴰ 6TER (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/71856
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="w9.fr" tvg-name="ᴴᴰ W9 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/w9-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ W9 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/29707
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="w9.fr" tvg-name="ˢᴰ W9 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/w9-fr.png" group-title="FRANCE GÉNÉRALISTE",ˢᴰ W9 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/670
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtl9.fr" tvg-name="ᴴᴰ RTL 9 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/7/75/RTL9_%282011%29.svg/2560px-RTL9_%282011%29.svg.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ RTL 9 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/318
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rtl9.fr" tvg-name="ˢᴰ RTL 9 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rtl9-fr.png" group-title="FRANCE GÉNÉRALISTE",ˢᴰ RTL 9 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/25743
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="c8.fr" tvg-name="ᴴᴰ⁺ C8 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/c8-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ⁺ C8 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/677
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="c8.fr" tvg-name="ˢᴰ C8 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/c8-fr.png" group-title="FRANCE GÉNÉRALISTE",ˢᴰ C8 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/4906
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ À PRENDRE OU À LAISSER (FR)" tvg-logo="https://s9.gifyu.com/images/SCXyP.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ À PRENDRE OU À LAISSER (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141130
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tfx.fr" tvg-name="ᴴᴰ TFX (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tfx-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TFX (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8887
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tfx.fr" tvg-name="ˢᴰ TFX (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/8/83/TFX_logo_2018.svg/1200px-TFX_logo_2018.svg.png" group-title="FRANCE GÉNÉRALISTE",ˢᴰ TFX (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/72312
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tmc.fr" tvg-name="ᴴᴰ TMC (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/a/a8/TMC_logo_2016.svg/1200px-TMC_logo_2016.svg.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TMC (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/918
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tmc.fr" tvg-name="ˢᴰ TMC (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tmc-fr.png" group-title="FRANCE GÉNÉRALISTE",ˢᴰ TMC (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/6315
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="parispremiere.fr" tvg-name="ᴴᴰ⁺ PARIS PREMIERE (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/paris-premiere-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ⁺ PARIS PREMIERE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/9503
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="parispremiere.fr" tvg-name="ˢᴰ PARIS PREMIERE (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/paris-premiere-fr.png" group-title="FRANCE GÉNÉRALISTE",ˢᴰ PARIS PREMIERE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/703
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tvbreizh.fr" tvg-name="ᴴᴰ TV BREIZH (FR)" tvg-logo="https://media.graphiline.com/graphiline/18154/logo-sign-graphiste-communication-8.jpg" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TV BREIZH (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/41547
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="weo.fr" tvg-name="ᴴᴰ WEO (FR)" tvg-logo="https://s9.gifyu.com/images/SCX0A.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ WEO (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/304
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="ab1.fr" tvg-name="ᴴᴰ AB 1 (FR)" tvg-logo="https://s9.gifyu.com/images/SZwx2.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ AB 1 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/701
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="ab3.be" tvg-name="ᴴᴰ AB 3 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ea/Logo_AB3.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ AB 3 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/4583
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="RTSUNHD" tvg-name="ᴴᴰ RTS UN (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/rts-un-ch.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ RTS UN (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/7325
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="RTSDEUX" tvg-name="ᴴᴰ RTS DEUX (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/rts-deux-ch.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ RTS DEUX (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/7324
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="lachaineparlementaire.fr" tvg-name="ᴴᴰ EUROPE 2 POP TV (FR)" tvg-logo="" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ EUROPE 2 POP TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/333
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="teva.fr" tvg-name="ᴴᴰ TEVA (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/teva-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TEVA (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/673
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cherie25.fr" tvg-name="ᴴᴰ CHERIE 25 (FR)" tvg-logo="https://www.planetecsat.com/wp-content/uploads/2012/11/ch%C3%A9rie25.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ CHERIE 25 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/706
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="eentertainment.fr" tvg-name="ᴴᴰ E! ENTERTAINMENT (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/e-entertainment-rs.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ E! ENTERTAINMENT (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10562
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="warnertv.fr" tvg-name="ʰᵈ WARNER (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/warner-tv-fr.png" group-title="FRANCE GÉNÉRALISTE",ʰᵈ WARNER (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8904
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="kto.fr" tvg-name="ᴴᴰ KTO (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/kto-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ KTO (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8589
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="novelastv.fr" tvg-name="ᴴᴰ NOVELAS (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/novelas-tv-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ NOVELAS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10720
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="bet.fr" tvg-name="ᴴᴰ BET (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/bet-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ BET (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10617
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ M6 INTERNATIONAL (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/m6-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ M6 INTERNATIONAL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141136
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠᵈ M6 INTERNATIONAL AFRIQUE (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/m6-fr.png" group-title="FRANCE GÉNÉRALISTE",ᶠᵈ M6 INTERNATIONAL AFRIQUE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141135
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ʰᵈ ALTICE STUDIO (FR)" tvg-logo="http://airysat-store.com/logo/logooooo/at.jfif" group-title="FRANCE GÉNÉRALISTE",ʰᵈ ALTICE STUDIO (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/74743
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ʰᵈ NHK WORLD JAPAN (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/nhk-world-japan-int.png" group-title="FRANCE GÉNÉRALISTE",ʰᵈ NHK WORLD JAPAN (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/88941
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ TLC (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tlc-de.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TLC (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141095
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ PUBLIC SÉNAT (FR)" tvg-logo="" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ PUBLIC SÉNAT (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141145
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ ⁽ˢ⁾ LCP AN-24/24 (FR)" tvg-logo="" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ ⁽ˢ⁾ LCP AN-24/24 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141142
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ʰᵈ M6 INTERNATIONAL (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/m6-fr.png" group-title="FRANCE GÉNÉRALISTE",ʰᵈ M6 INTERNATIONAL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141766
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ʰᵈ M6 INTERNATIONAL AFRIQUE (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/m6-fr.png" group-title="FRANCE GÉNÉRALISTE",ʰᵈ M6 INTERNATIONAL AFRIQUE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141765
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ʰᵈ TL7 (FR)" tvg-logo="https://s9.gifyu.com/images/SCXY1.png" group-title="FRANCE GÉNÉRALISTE",ʰᵈ TL7 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141758
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ʰᵈ TELE NOVELA (FR)" tvg-logo="https://s9.gifyu.com/images/SCXYY.png" group-title="FRANCE GÉNÉRALISTE",ʰᵈ TELE NOVELA (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141757
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ VIÀTÉLÉPAESE (FR)" tvg-logo="https://s12.gifyu.com/images/SZjWX.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ VIÀTÉLÉPAESE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141751
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ VIÀ MIRABELLE (FR)" tvg-logo="https://s9.gifyu.com/images/SCXtk.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ VIÀ MIRABELLE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141749
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ VIÀ OCCITANIE (FR)" tvg-logo="https://s9.gifyu.com/images/SCXiD.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ VIÀ OCCITANIE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141750
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ MGG TV (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/mgg-tv-fr.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ MGG TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141279
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ TÉLÉNANTES (FR)" tvg-logo="https://s9.gifyu.com/images/SCXCe.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TÉLÉNANTES (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141748
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ TV8 MOSELLE-EST (FR)" tvg-logo="https://s9.gifyu.com/images/SCXtL.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TV8 MOSELLE-EST (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141747
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ TV8 MONT-BLANC (FR)" tvg-logo="https://s13.gifyu.com/images/SCGun.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TV8 MONT-BLANC (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141746
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ TV7 BORDEAUX (FR)" tvg-logo="https://s9.gifyu.com/images/SCX6F.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TV7 BORDEAUX (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141745
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ TEBEO (FR)" tvg-logo="" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TEBEO (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141744
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ MOSELLE TV (FR)" tvg-logo="https://s9.gifyu.com/images/SCXtv.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ MOSELLE TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141743
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL 32 (FR)" tvg-logo="https://s9.gifyu.com/images/SCPm5.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ CANAL 32 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141741
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ ANGERS TÉLÉ (FR)" tvg-logo="https://s9.gifyu.com/images/SCXrK.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ ANGERS TÉLÉ (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/170372
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ [ˢᵀⱽ⁺] HOMICIDE (FR)" tvg-logo="https://s9.gifyu.com/images/SZopO.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ [ˢᵀⱽ⁺] HOMICIDE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172165
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ʰᵈDEGRASSI [STV+] FR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/degrassi-vod-us.png" group-title="FRANCE GÉNÉRALISTE",ʰᵈDEGRASSI [STV+] FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172164
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ [ˢᵀⱽ⁺] À PRENDRE OU À LAISSER (FR)" tvg-logo="https://s10.gifyu.com/images/SYdJt.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ [ˢᵀⱽ⁺] À PRENDRE OU À LAISSER (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172155
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ BLACKPILLS (FR)" tvg-logo="https://s13.gifyu.com/images/SCG7X.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ BLACKPILLS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172154
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ SALTO PREMIUM (FR)" tvg-logo="https://s9.gifyu.com/images/SCXPl.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ SALTO PREMIUM (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172145
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CHEFCLUB TV (FR)" tvg-logo="https://s12.gifyu.com/images/SZbCB.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ CHEFCLUB TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/170362
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ TV MONACO (FR)" tvg-logo="https://tv5monde.epresspack.me/storage/clients/79/TV_MONACO_LOGO_NUIT_ROUGE_1693385304.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TV MONACO (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/170361
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ Novo19 (FR)" tvg-logo="https://i.imgur.com/Fn3t1QY.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ Novo19 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/170358
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ LYON CAPITALE (FR)" tvg-logo="https://s9.gifyu.com/images/SCXrR.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ LYON CAPITALE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141742
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL 21 (FR)" tvg-logo="https://s9.gifyu.com/images/SCXeS.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ CANAL 21 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141740
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ Maison & Travaux  (M) FR" tvg-logo="https://www.francetvpub.fr/wp-content/uploads/2022/01/maisontravauxtv-300x150.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ Maison & Travaux  (M) FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/182519
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ [ˢᵀⱽ⁺] FAMILY CLUB (FR)" tvg-logo="https://s12.gifyu.com/images/SYuEu.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ [ˢᵀⱽ⁺] FAMILY CLUB (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/182515
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ SUD1ÈRE (FR)" tvg-logo="https://i.imgur.com/nRxHG6Q.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ SUD1ÈRE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/134637
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ [ˢᵀⱽ⁺] GÉNÉRATION SITCOMS (FR)" tvg-logo="https://s12.gifyu.com/images/SZraj.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ [ˢᵀⱽ⁺] GÉNÉRATION SITCOMS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/183975
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ [ˢᵀⱽ⁺] FAILARMY (FR)" tvg-logo="https://s12.gifyu.com/images/SrR7g.webp" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ [ˢᵀⱽ⁺] FAILARMY (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/183973
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ [ˢᵀⱽ⁺] MASTERCHEF (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/master-chef-vod.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ [ˢᵀⱽ⁺] MASTERCHEF (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/183972
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ [ˢᵀⱽ⁺]  NASHVILLE CHANNEL (FR)" tvg-logo="https://s9.gifyu.com/images/SZrQQ.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ [ˢᵀⱽ⁺]  NASHVILLE CHANNEL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/183971
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ [ˢᵀⱽ⁺] PASSION NOVELAS (FR)" tvg-logo="https://s9.gifyu.com/images/SZr4Z.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ [ˢᵀⱽ⁺] PASSION NOVELAS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/183970
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ [ˢᵀⱽ⁺] PEOPLE ARE AWESOME (FR)" tvg-logo="https://s12.gifyu.com/images/SZraA.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ [ˢᵀⱽ⁺] PEOPLE ARE AWESOME (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/183969
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ [ˢᵀⱽ⁺] STORMCAST NOVELAS (FR)" tvg-logo="https://s9.gifyu.com/images/SZr4w.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ [ˢᵀⱽ⁺] STORMCAST NOVELAS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/185929
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ MBC SAT (FR)" tvg-logo="https://i.imgur.com/qpRbBOK.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ MBC SAT (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/134635
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ TVT (FR)" tvg-logo="https://i.imgur.com/QLtKd9d.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ TVT (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/134639
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ [ˢᵀⱽ⁺] ADN (FR)" tvg-logo="https://s12.gifyu.com/images/SZrCY.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ [ˢᵀⱽ⁺] ADN (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187870
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ [ˢᵀⱽ⁺] DRIVE TV (FR)" tvg-logo="https://s9.gifyu.com/images/SZYKh.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ [ˢᵀⱽ⁺] DRIVE TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187868
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ DREAMWORKS (FR)" tvg-logo="http://logo.protv.cc/picons/logos/logos/DREAMWORKS.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ DREAMWORKS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/189937
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ [ˢᵀⱽ⁺] POPCORN (FR)" tvg-logo="https://s9.gifyu.com/images/SZYs8.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ [ˢᵀⱽ⁺] POPCORN (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/189931
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ T18 (FR)" tvg-logo="https://i.imgur.com/a85PXHH.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ T18 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/189930
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ [ˢᵀⱽ⁺] RUNTIME (FR)" tvg-logo="https://s9.gifyu.com/images/SZfe8.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ [ˢᵀⱽ⁺] RUNTIME (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187869
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ TVM (FR)" tvg-logo="https://i.imgur.com/Yr0iJU9.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ TVM (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/134638
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ LESPRIT SORCIER TV (FR)" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_220_Esprit_sorcier_alpha_orange_800x400_8e6009c26d.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ LESPRIT SORCIER TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/197149
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ LE FIGARO TV ÎLE-DE-FRANCE (FR)" tvg-logo="https://i.imgur.com/eALTkhT.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ LE FIGARO TV ÎLE-DE-FRANCE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/197148
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ [ˢᵀⱽ⁺] ÉPICURIEUX (FR)" tvg-logo="https://s12.gifyu.com/images/SZraz.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ [ˢᵀⱽ⁺] ÉPICURIEUX (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187867
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ SQOOL TV (FR)" tvg-logo="https://s12.gifyu.com/images/SZ9YO.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ SQOOL TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/197145
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ TÉLÉ KRÉOL (FR)" tvg-logo="https://i.imgur.com/7SBGoQM.png" group-title="FRANCE GÉNÉRALISTE",ᶠʰᵈ TÉLÉ KRÉOL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/134626
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] WASABI HD" tvg-logo="https://i.imgur.com/7dukCOv.png" group-title="FRANCE GÉNÉRALISTE",[FR] WASABI HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208007
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Warner TV Next HD" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/warner_tv_next.png" group-title="FRANCE GÉNÉRALISTE",[FR] Warner TV Next HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208006
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Top Gear HD" tvg-logo="https://i.imgur.com/BUCb0hL.png" group-title="FRANCE GÉNÉRALISTE",[FR] Top Gear HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208003
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] OLPlay HD" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/OL_Play.png" group-title="FRANCE GÉNÉRALISTE",[FR] OLPlay HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207993
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Homicide HD" tvg-logo="https://i.imgur.com/fENa4xP.png" group-title="FRANCE GÉNÉRALISTE",[FR] Homicide HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207990
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] ES1 Channel HD" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/ES1_Channel_HD.png" group-title="FRANCE GÉNÉRALISTE",[FR] ES1 Channel HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207985
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] E! HD" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/E.png" group-title="FRANCE GÉNÉRALISTE",[FR] E! HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207983
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR| MIEUX HD" tvg-logo="https://freebox.cdn.scw.iliad.fr/large_thumbnail_COULEUR_edd99e7eee.png" group-title="FRANCE GÉNÉRALISTE",FR| MIEUX HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/199692
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ Star Academy TV (FR)" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-secret-story-3935ed-01c0f2-0@3x.png" group-title="FRANCE GÉNÉRALISTE",ᴴᴰ Star Academy TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/205835
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="|FR| LESPRIT SORCIER TV ʜᴅ" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_220_Esprit_sorcier_alpha_orange_800x400_8e6009c26d.png" group-title="FRANCE GÉNÉRALISTE",|FR| LESPRIT SORCIER TV ʜᴅ
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/205836
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ (RG) France.tv (La chaine)" tvg-logo="https://www.france.tv/_next/static/media/event-roland-garros.7aeb122a.png" group-title="FRANCE.TV",ᴴᴰ (RG) France.tv (La chaine)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/183915
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ France.tv Sports" tvg-logo="https://www.france.tv/images/responsive/logos/channels/francetv-desktop.svg" group-title="FRANCE.TV",ᴴᴰ France.tv Sports
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/133573
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ⁺ FRANCE 2 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-2-fr.png" group-title="FRANCE.TV",ᴴᴰ⁺ FRANCE 2 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141243
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="france2.fr" tvg-name="ᴴᴰ FRANCE 2" tvg-logo="https://logos-marques.com/wp-content/uploads/2022/03/France-2-Logo.png" group-title="FRANCE.TV",ᴴᴰ FRANCE 2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/666
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="france2.fr" tvg-name="ˢᴰ FRANCE 2" tvg-logo="https://logos-marques.com/wp-content/uploads/2022/03/France-2-Logo.png" group-title="FRANCE.TV",ˢᴰ FRANCE 2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/9499
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="⁻¹ᴴ FRANCE 2" tvg-logo="https://logos-marques.com/wp-content/uploads/2022/03/France-2-Logo.png" group-title="FRANCE.TV",⁻¹ᴴ FRANCE 2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35134
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="⁻⁵ᴴ FRANCE 2" tvg-logo="https://logos-marques.com/wp-content/uploads/2022/03/France-2-Logo.png" group-title="FRANCE.TV",⁻⁵ᴴ FRANCE 2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35133
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="france3.fr" tvg-name="ᴴᴰ FRANCE 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/2398px-France_3_2018.svg.png" group-title="FRANCE.TV",ᴴᴰ FRANCE 3
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/9513
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="france3.fr" tvg-name="ˢᴰ FRANCE 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/2398px-France_3_2018.svg.png" group-title="FRANCE.TV",ˢᴰ FRANCE 3
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/667
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="⁻¹ᴴ FRANCE 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/2398px-France_3_2018.svg.png" group-title="FRANCE.TV",⁻¹ᴴ FRANCE 3
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35132
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="⁻⁵ᴴ FRANCE 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/2398px-France_3_2018.svg.png" group-title="FRANCE.TV",⁻⁵ᴴ FRANCE 3
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35131
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="france4.fr" tvg-name="ᴴᴰ FRANCE 4 (OKOO)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT89UJ3LGj-hTzf0Y3D8bWtVsjlQ9OrRuyhdg&usqp=CAU" group-title="FRANCE.TV",ᴴᴰ FRANCE 4 (OKOO)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/9639
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="france4.fr" tvg-name="ˢᴰ FRANCE 4 (OKOO)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT89UJ3LGj-hTzf0Y3D8bWtVsjlQ9OrRuyhdg&usqp=CAU" group-title="FRANCE.TV",ˢᴰ FRANCE 4 (OKOO)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/668
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FR5HD" tvg-name="ᴴᴰ FRANCE 5" tvg-logo="https://static1.purepeople.com/articles/9/33/69/59/@/4800302-logo-de-la-chaine-france-5-1200x0-2.jpg" group-title="FRANCE.TV",ᴴᴰ FRANCE 5
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/9640
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="france5.fr" tvg-name="ˢᴰ FRANCE 5" tvg-logo="https://static1.purepeople.com/articles/9/33/69/59/@/4800302-logo-de-la-chaine-france-5-1200x0-2.jpg" group-title="FRANCE.TV",ˢᴰ FRANCE 5
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/669
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE TV SERIES" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE TV SERIES
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135810
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ FRANCE TV SERIES" tvg-logo="" group-title="FRANCE.TV",ᶠʰᵈ FRANCE TV SERIES
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135809
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 NOA" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 NOA
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135808
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 AUVERGNE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 AUVERGNE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135806
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 POITOU-CHARENTES" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 POITOU-CHARENTES
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135805
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 PAYS DE LA LOIRE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 PAYS DE LA LOIRE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135804
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 PARIS ILE-DE-FRANCE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 PARIS ILE-DE-FRANCE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135803
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 NORD PAS-DE-CALAIS" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 NORD PAS-DE-CALAIS
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135802
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 MIDI PYRÉNÉES" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 MIDI PYRÉNÉES
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135801
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 LORRAINE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 LORRAINE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135800
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 LIMOUSIN" tvg-logo="https://s9.gifyu.com/images/SZ7eY.png" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 LIMOUSIN
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135799
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 LANGUEDOC-ROUSSILLON" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 LANGUEDOC-ROUSSILLON
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135798
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 BASSE-NORMANDIE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 BASSE-NORMANDIE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135797
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 FRANCHE-COMTÉ" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 FRANCHE-COMTÉ
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135796
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 CÔTE D'AZUR" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 CÔTE D'AZUR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135795
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 CORSE VIA STELLA" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 CORSE VIA STELLA
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135794
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 CHAMPAGNE-ARDENNE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 CHAMPAGNE-ARDENNE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135793
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 CENTRE VAL DE LOIRE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 CENTRE VAL DE LOIRE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135792
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 BRETAGNE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 BRETAGNE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135791
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 BOURGOGNE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 BOURGOGNE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135790
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 HAUTE-NORMANDIE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 HAUTE-NORMANDIE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135789
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 RHÔNE-ALPES" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 RHÔNE-ALPES
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135788
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 AQUITAINE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 AQUITAINE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135787
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 ALSACE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 ALSACE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135786
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ FRANCE 3 ALPE" tvg-logo="" group-title="FRANCE.TV",ᴴᴰ FRANCE 3 ALPE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135785
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] France TV séries HD" tvg-logo="https://i.imgur.com/JJqPK8x.png" group-title="FRANCE.TV",[FR] France TV séries HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207988
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] France TV docs HD" tvg-logo="https://i.imgur.com/fLC9zkf.png" group-title="FRANCE.TV",[FR] France TV docs HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207986
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland garros - Court PC" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland garros - Court PC
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208502
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland Garros - Court SM" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland Garros - Court SM
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208618
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland Garros - Court SL" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland Garros - Court SL
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208508
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland garros - Finale - Tennis-Fauteuil Simple Dames : Diede De Groot vs Ksénia Chasteau" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland garros - Finale - Tennis-Fauteuil Simple Dames : Diede De Groot vs Ksénia Chasteau
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208532
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland garros Finale - Double Messieurs : Granollers / Zeballos vs Heliovaara / Patten" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland garros Finale - Double Messieurs : Granollers / Zeballos vs Heliovaara / Patten
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208590
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland Garros - Court 10" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland Garros - Court 10
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208499
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland Garros - Court 5" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland Garros - Court 5
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208510
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland Garros - Court 7" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland Garros - Court 7
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208501
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland Garros - Court 8" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland Garros - Court 8
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208503
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland Garros - Court 6" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland Garros - Court 6
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208509
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland Garros - Court 9" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland Garros - Court 9
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208504
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland Garros - Court 11" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland Garros - Court 11
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208589
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland Garros - Court 12" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland Garros - Court 12
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208505
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland Garros - Court 13" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland Garros - Court 13
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208506
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Roland Garros - Court 14" tvg-logo="https://thumbs.dreamstime.com/z/realistic-vector-logo-french-open-roland-garros-grand-slam-tennis-tournament-250143111.jpg" group-title="FRANCE.TV",Roland Garros - Court 14
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208507
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ OLYMPIA TV (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/olympia-tv-fr.png" group-title="FRANCE.TV",ᶠʰᵈ OLYMPIA TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/143759
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ (ᴹ) L1⁺ 1" tvg-logo="https://i.imgur.com/DpjksnU.png" group-title="LIGUE1+ (LFP)",ᴴᴰ (ᴹ) L1⁺ 1
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/190905
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ L1⁺ 1" tvg-logo="https://i.imgur.com/DpjksnU.png" group-title="LIGUE1+ (LFP)",ᴴᴰ L1⁺ 1
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187624
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ (ᴹ) L1⁺ 1" tvg-logo="https://i.imgur.com/DpjksnU.png" group-title="LIGUE1+ (LFP)",ˢᴰ (ᴹ) L1⁺ 1
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/190906
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ L1⁺ 1" tvg-logo="https://i.imgur.com/DpjksnU.png" group-title="LIGUE1+ (LFP)",ˢᴰ L1⁺ 1
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187625
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ (ᴹ) L1⁺ 2" tvg-logo="https://i.imgur.com/66aFANn.png" group-title="LIGUE1+ (LFP)",ᴴᴰ (ᴹ) L1⁺ 2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/190908
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ L1⁺ 2" tvg-logo="https://i.imgur.com/66aFANn.png" group-title="LIGUE1+ (LFP)",ᴴᴰ L1⁺ 2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187626
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ (ᴹ) L1⁺2" tvg-logo="https://i.imgur.com/66aFANn.png" group-title="LIGUE1+ (LFP)",ˢᴰ (ᴹ) L1⁺2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/190909
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ L1⁺2" tvg-logo="https://i.imgur.com/66aFANn.png" group-title="LIGUE1+ (LFP)",ˢᴰ L1⁺2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187627
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ L1⁺ 3" tvg-logo="https://i.imgur.com/XiQkGET.png" group-title="LIGUE1+ (LFP)",ᴴᴰ L1⁺ 3
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187628
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ L1⁺ 3" tvg-logo="https://i.imgur.com/XiQkGET.png" group-title="LIGUE1+ (LFP)",ˢᴰ L1⁺ 3
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187629
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ L1⁺ 4" tvg-logo="https://i.imgur.com/Xmz4w8v.png" group-title="LIGUE1+ (LFP)",ᴴᴰ L1⁺ 4
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187630
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ L1⁺ 4" tvg-logo="https://i.imgur.com/Xmz4w8v.png" group-title="LIGUE1+ (LFP)",ˢᴰ L1⁺ 4
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187631
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ L1⁺ 5" tvg-logo="https://i.imgur.com/7CCThjO.png" group-title="LIGUE1+ (LFP)",ᴴᴰ L1⁺ 5
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187632
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ L1⁺ 5" tvg-logo="https://i.imgur.com/7CCThjO.png" group-title="LIGUE1+ (LFP)",ˢᴰ L1⁺ 5
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187633
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ L1⁺ 6" tvg-logo="https://i.imgur.com/V4LC6qP.png" group-title="LIGUE1+ (LFP)",ᴴᴰ L1⁺ 6
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187634
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ L1⁺6" tvg-logo="https://i.imgur.com/V4LC6qP.png" group-title="LIGUE1+ (LFP)",ˢᴰ L1⁺6
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187635
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ L1⁺ 7" tvg-logo="https://i.imgur.com/QFx4xsC.png" group-title="LIGUE1+ (LFP)",ˢᴰ L1⁺ 7
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187636
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ L1⁺ 7" tvg-logo="https://i.imgur.com/QFx4xsC.png" group-title="LIGUE1+ (LFP)",ᴴᴰ L1⁺ 7
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187637
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ L1⁺ 8" tvg-logo="https://i.imgur.com/uGUamLB.png" group-title="LIGUE1+ (LFP)",ᴴᴰ L1⁺ 8
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187638
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ L1⁺ 8" tvg-logo="https://i.imgur.com/uGUamLB.png" group-title="LIGUE1+ (LFP)",ˢᴰ L1⁺ 8
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/187639
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ L1⁺ 9" tvg-logo="https://i.imgur.com/qF7E2pM.png" group-title="LIGUE1+ (LFP)",ᴴᴰ L1⁺ 9
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/188277
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ L1⁺ 9" tvg-logo="https://i.imgur.com/qF7E2pM.png" group-title="LIGUE1+ (LFP)",ˢᴰ L1⁺ 9
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/188279
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ L1⁺ 10" tvg-logo="https://i.imgur.com/91PNlOH.png" group-title="LIGUE1+ (LFP)",ᴴᴰ L1⁺ 10
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/188280
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ L1⁺ 10" tvg-logo="https://i.imgur.com/91PNlOH.png" group-title="LIGUE1+ (LFP)",ˢᴰ L1⁺ 10
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/188278
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalplus.fr" tvg-name="ᴴᴰ CANAL+ (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-fr.png" group-title="CANAL+",ᴴᴰ CANAL+ (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/361
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalplus.fr" tvg-name="ᴴᴰ CANAL+ (C+) FR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-fr.png" group-title="CANAL+",ᴴᴰ CANAL+ (C+) FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/5069
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalplus.fr" tvg-name="ˢᴰ CANAL+ (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-fr.png" group-title="CANAL+",ˢᴰ CANAL+ (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/177323
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="⁻¹ᴴ Canal + (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-fr.png" group-title="CANAL+",⁻¹ᴴ Canal + (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35129
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL + CAN (FR)" tvg-logo="https://www.canalplusgroup.com/_next/image?url=%2Fuploads%2Fcan_fond_blanc_bb4f5f3a21.png%3Fs%3D720x400%26f%3Dwebp&w=2560&q=75" group-title="CANAL+",ᴴᴰ CANAL + CAN (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35130
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalplusfoot.fr" tvg-name="ᴴᴰ CANAL+ FOOT (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-foot-fr.png" group-title="CANAL+",ᴴᴰ CANAL+ FOOT (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/90084
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalplusfoot.fr" tvg-name="ˢᴰ CANAL+ FOOT (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-foot-fr.png" group-title="CANAL+",ˢᴰ CANAL+ FOOT (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/94288
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 1 (FR)" tvg-logo="https://i.imgur.com/UP77soL.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 1 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147702
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 2 (FR)" tvg-logo="https://i.imgur.com/NAIWPJp.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 2 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147704
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 3 (FR)" tvg-logo="https://i.imgur.com/JHvjdhF.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 3 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147706
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 4 (FR)" tvg-logo="https://i.imgur.com/UbpsCep.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 4 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147708
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 5 (FR)" tvg-logo="https://i.imgur.com/jLufw4C.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 5 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147710
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 6 (FR)" tvg-logo="https://i.imgur.com/EuJAlHJ.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 6 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147711
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 7 (FR)" tvg-logo="https://i.imgur.com/bqTUfvP.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 7 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147713
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 8 (FR)" tvg-logo="https://i.imgur.com/ydpK3yG.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 8 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147714
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 9 (FR)" tvg-logo="https://i.imgur.com/XrYain3.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 9 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147715
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 10 (FR)" tvg-logo="https://i.imgur.com/fkCneVz.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 10 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147716
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 11 (FR)" tvg-logo="https://i.imgur.com/elOsV3z.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 11 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147717
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 12 (FR)" tvg-logo="https://i.imgur.com/Ylqf9De.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 12 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147718
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 13 (FR)" tvg-logo="https://i.imgur.com/W7jLHMR.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 13 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147719
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 14 (FR)" tvg-logo="https://i.imgur.com/xVCTiue.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 14 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147720
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 15 (FR)" tvg-logo="https://i.imgur.com/txcONbZ.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 15 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147721
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 16 (FR)" tvg-logo="https://i.imgur.com/tMk793P.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 16 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147722
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 17 (FR)" tvg-logo="https://i.imgur.com/QEPacyT.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 17 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147723
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 18 (FR)" tvg-logo="https://i.imgur.com/t1RDWEi.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 18 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147724
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ LIVE 19 (FR)" tvg-logo="https://i.imgur.com/5XouDSW.png" group-title="CANAL+",ᴴᴰ CANAL+ LIVE 19 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/147725
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalpluspremierleague.fr" tvg-name="ᴴᴰ CANAL+ PREMIER LEAGUE (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-premier-league-fr.png" group-title="CANAL+",ᴴᴰ CANAL+ PREMIER LEAGUE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/59482
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ SPORTS 360 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-360-fr.png" group-title="CANAL+",ᴴᴰ CANAL+ SPORTS 360 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/363
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalplussport360.fr" tvg-name="ˢᴰ CANAL+ SPORTS 360 (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-360-fr.png" group-title="CANAL+",ˢᴰ CANAL+ SPORTS 360 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/5067
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalplussport.fr" tvg-name="ᴴᴰ CANAL+ SPORTS (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-fr.png" group-title="CANAL+",ᴴᴰ CANAL+ SPORTS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/359
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ CANAL+ SPORTS (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-fr.png" group-title="CANAL+",ˢᴰ CANAL+ SPORTS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/651
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="⁻¹ᴴ CANAL+ SPORTS (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-fr.png" group-title="CANAL+",⁻¹ᴴ CANAL+ SPORTS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/79020
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="⁻⁵ᴴ CANAL+ SPORTS (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-fr.png" group-title="CANAL+",⁻⁵ᴴ CANAL+ SPORTS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/79021
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ BOX OFFICE (FR)" tvg-logo="https://alloforfait.fr/wp-content/uploads/2023/02/cana-box-office.gif" group-title="CANAL+",ᴴᴰ CANAL+ BOX OFFICE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/121776
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalpluscinema.fr" tvg-name="ᶠʰᵈ CANAL+ CINEMA (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-cinemas-fr.png" group-title="CANAL+",ᶠʰᵈ CANAL+ CINEMA (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10621
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalpluscinema.fr" tvg-name="ᴴᴰ CANAL+ CINEMA (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-cinemas-fr.png" group-title="CANAL+",ᴴᴰ CANAL+ CINEMA (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/684
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalpluscinema.fr" tvg-name="ˢᴰ CANAL+ CINEMA (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-cinemas-fr.png" group-title="CANAL+",ˢᴰ CANAL+ CINEMA (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/5066
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalplusseries.fr" tvg-name="ᴴᴰ CANAL+ SERIES (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-series-fr.png" group-title="CANAL+",ᴴᴰ CANAL+ SERIES (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/360
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalplusseries.fr" tvg-name="ˢᴰ CANAL+ SERIES (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-series-fr.png" group-title="CANAL+",ˢᴰ CANAL+ SERIES (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/5068
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalpluskids.fr" tvg-name="ᴴᴰ CANAL+ KIDS (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-kids-fr.png" group-title="CANAL+",ᴴᴰ CANAL+ KIDS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/362
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="canalpluskids.fr" tvg-name="ˢᴰ CANAL+ KIDS (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-kids-fr.png" group-title="CANAL+",ˢᴰ CANAL+ KIDS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/72313
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ GRAND ÉCRAN (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-grand-ecran-fr.png" group-title="CANAL+",ᴴᴰ CANAL+ GRAND ÉCRAN (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/90086
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ DOCS (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-docs-fr.png" group-title="CANAL+",ᴴᴰ CANAL+ DOCS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/144976
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ TOP14 RUGBY  (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/1/1b/C%2BTop_14.png" group-title="CANAL+",ᴴᴰ CANAL+ TOP14 RUGBY  (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/134790
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ CANAL+ MOTOGP (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-moto-gp-fr.png" group-title="CANAL+",ˢᴰ CANAL+ MOTOGP (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/59481
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL+ FIRST  (FR)" tvg-logo="https://s9.gifyu.com/images/SCXPQ.png" group-title="CANAL+",ᴴᴰ CANAL+ FIRST  (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172153
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="natgeo.fr" tvg-name="ᴴᴰ⁺ NATIONAL GEOGRAPHIC (FR)" tvg-logo="https://1000logos.net/wp-content/uploads/2017/04/national-geographic-symbol.jpg" group-title="FRANCE DÉCOUVERTE",ᴴᴰ⁺ NATIONAL GEOGRAPHIC (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/4582
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="natgeo.fr" tvg-name="ˢᴰ NATIONAL GEOGRAPHIC (FR)" tvg-logo="https://1000logos.net/wp-content/uploads/2017/04/national-geographic-symbol.jpg" group-title="FRANCE DÉCOUVERTE",ˢᴰ NATIONAL GEOGRAPHIC (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10848
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="natgeowild.fr" tvg-name="ᴴᴰ⁺ NATIONAL GEOGRAPHIC WILD (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/1024px-National_Geographic_Wild_logo.svg.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ⁺ NATIONAL GEOGRAPHIC WILD (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/328
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="natgeowild.fr" tvg-name="ˢᴰ NATIONAL GEOGRAPHIC WILD (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/1024px-National_Geographic_Wild_logo.svg.png" group-title="FRANCE DÉCOUVERTE",ˢᴰ NATIONAL GEOGRAPHIC WILD (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10849
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="discoverychannel.fr" tvg-name="ᴴᴰ⁺ DISCOVERY CHANNEL (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/discovery-channel-de.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ⁺ DISCOVERY CHANNEL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10616
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ DISCOVERY CHANNEL (C+) FR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/discovery-channel-de.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ DISCOVERY CHANNEL (C+) FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/184484
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="discoverychannel.fr" tvg-name="ˢᴰ DISCOVERY CHANNEL (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/discovery-channel-de.png" group-title="FRANCE DÉCOUVERTE",ˢᴰ DISCOVERY CHANNEL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/9501
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="discoveryscience.fr" tvg-name="ᴴᴰ⁺ DISCOVERY SCIENCE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Discovery_science_new_logo_2017.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ⁺ DISCOVERY SCIENCE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10614
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="discoveryscience.fr" tvg-name="ᴴᴰ DISCOVERY SCIENCE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Discovery_science_new_logo_2017.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ DISCOVERY SCIENCE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/349
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="discoveryinvestigation.fr" tvg-name="ᶠʰᵈ DISCOVERY INVESTIGATION (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Logo_id.png" group-title="FRANCE DÉCOUVERTE",ᶠʰᵈ DISCOVERY INVESTIGATION (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8932
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ INVESTIGATION DISCOVERY (C+) FR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/investigation-discovery-uk.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ INVESTIGATION DISCOVERY (C+) FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/184485
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="discoveryinvestigation.fr" tvg-name="ᴴᴰ⁺ DISCOVERY INVESTIGATION (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Logo_id.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ⁺ DISCOVERY INVESTIGATION (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/66430
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rmcdecouverte.fr" tvg-name="ᴴᴰ⁺ RMC DECOUVERTE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/2560px-RMC_D%C3%A9couverte_logo_2017.svg.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ⁺ RMC DECOUVERTE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8900
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rmcdecouverte.fr" tvg-name="ᴴᴰ RMC DECOUVERTE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/2560px-RMC_D%C3%A9couverte_logo_2017.svg.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ RMC DECOUVERTE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/2483
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="chassepeche.fr" tvg-name="ᴴᴰ⁺ CHASSE & PECHE (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/chasse-et-peche-fr.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ⁺ CHASSE & PECHE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/68684
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="chassepeche.fr" tvg-name="ᴴᴰ CHASSE & PECHE (FR)" tvg-logo="https://i.pinimg.com/originals/77/2a/cc/772accd68ee9f46d3144280705382c2c.jpg" group-title="FRANCE DÉCOUVERTE",ᴴᴰ CHASSE & PECHE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/356
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="scienceandvie.fr" tvg-name="ᴴᴰ SCIENCE ET VIE TV (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/4/42/Science_et_Vie.jpg" group-title="FRANCE DÉCOUVERTE",ᴴᴰ SCIENCE ET VIE TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/317
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="planeteplus.fr" tvg-name="ᴴᴰ PLANÈTE+ (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/41/Planete_plus_hd.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ PLANÈTE+ (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/2971
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="planeteadventureexperience.fr" tvg-name="ᴴᴰ PLANÈTE+ AVENTUR (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/f/f6/Planeteplusaventure.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ PLANÈTE+ AVENTUR (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/319
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="planetecrimeinvestigation.fr" tvg-name="ᴴᴰ PLANÈTE+ CRIME (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/d/dd/Planetepluscrime.png/800px-Planetepluscrime.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ PLANÈTE+ CRIME (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/320
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="toutehistoire.fr" tvg-name="ᴴᴰ TOUTE L HISTOIRE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/53/Toute_L%27Histoire.svg/1280px-Toute_L%27Histoire.svg.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ TOUTE L HISTOIRE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/336
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="toutehistoire.fr" tvg-name="FR: TOUTE L HISTOIRE" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/53/Toute_L%27Histoire.svg/1280px-Toute_L%27Histoire.svg.png" group-title="FRANCE DÉCOUVERTE",FR: TOUTE L HISTOIRE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/71419
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="arte.fr" tvg-name="ˢᴰ ARTE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Arte-Logo.svg/1280px-Arte-Logo.svg.png" group-title="FRANCE DÉCOUVERTE",ˢᴰ ARTE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/367
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="animaux.fr" tvg-name="ᴴᴰ ANIMAUX (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/a/a2/Logo-Animaux-2017.svg/1280px-Logo-Animaux-2017.svg.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ ANIMAUX (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/368
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="ushuaiatv.fr" tvg-name="ᴴᴰ USHUAIA TV (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/d/d0/Ushua%C3%AFa_TV_logo_2019.svg/1280px-Ushua%C3%AFa_TV_logo_2019.svg.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ USHUAIA TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/307
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="ushuaiatv.fr" tvg-name="FR: USHUAIA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/d/d0/Ushua%C3%AFa_TV_logo_2019.svg/1280px-Ushua%C3%AFa_TV_logo_2019.svg.png" group-title="FRANCE DÉCOUVERTE",FR: USHUAIA TV
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/72311
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="crimedistrict.fr" tvg-name="ᴴᴰ CRIME DISTRICT (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/c/c5/Crime_District_logo_2016.svg/2560px-Crime_District_logo_2016.svg.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ CRIME DISTRICT (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8505
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="trek.fr" tvg-name="ᴴᴰ TREK (FR)" tvg-logo="https://logowik.com/content/uploads/images/trek-bicycle-corporation2920.jpg" group-title="FRANCE DÉCOUVERTE",ᴴᴰ TREK (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/7316
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="seasons.fr" tvg-name="ᴴᴰ SEASONS (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/seasons-fr.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ SEASONS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/6081
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="polarplus.fr" tvg-name="ᴴᴰ POLAR+ (FR)" tvg-logo="https://thumb.canalplus.pro/http/unsafe/1920x1080/smart/creativemedia-image.canalplus.pro/content/0001/06/b41175f772144fc51d1f818129f9a6f28f7ab240.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ POLAR+ (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/351
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="histoire.fr" tvg-name="ᴴᴰ HISTOIRE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/5c/Histoire_TV_logo_2019.svg/langfr-250px-Histoire_TV_logo_2019.svg.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ HISTOIRE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/7897
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rmcstory.fr" tvg-name="ᴴᴰ⁺ RMC STORY (FR)" tvg-logo="https://urgencemedia.com/assets/images/radios/rmc-story.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ⁺ RMC STORY (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/5281
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="rmcstory.fr" tvg-name="ᴴᴰ RMC STORY (FR)" tvg-logo="https://urgencemedia.com/assets/images/radios/rmc-story.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ RMC STORY (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8840
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ ARTE (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/arte-de.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ ARTE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/143713
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: PLANÈTE+ CRIME" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/planete-plus-crime-fr.png" group-title="FRANCE DÉCOUVERTE",FR: PLANÈTE+ CRIME
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/143711
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="discoveryfamily.fr" tvg-name="ᴴᴰ DISCOVERY FAMILY (FR)" tvg-logo="s:1:/images/kh8ZGHl0nE9kf-htFugGF4xishl8PzXWcwNrnFl3B7IMn890uEm5DxDpAiYexIFIc3aDJpH5JtrQwpC6uzLyQw.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ DISCOVERY FAMILY (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/9777
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ SEASONS (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/seasons-fr.png" group-title="FRANCE DÉCOUVERTE",ᶠʰᵈ SEASONS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/87120
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR|| TRAILERS FHD [STV+]" tvg-logo="https://s12.gifyu.com/images/SYdee.png" group-title="FRANCE DÉCOUVERTE",FR|| TRAILERS FHD [STV+]
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/88942
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ DESTINATION NATURE  [STV+] FR" tvg-logo="https://s12.gifyu.com/images/SZoM2.png" group-title="FRANCE DÉCOUVERTE",ᶠʰᵈ DESTINATION NATURE  [STV+] FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/189897
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ TOP SANTÉ [STV+] FR" tvg-logo="https://s12.gifyu.com/images/SZDXi.png" group-title="FRANCE DÉCOUVERTE",ᶠʰᵈ TOP SANTÉ [STV+] FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172162
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ WILD SIDE TV  [STV+] FR" tvg-logo="https://s10.gifyu.com/images/SYu3b.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ WILD SIDE TV  [STV+] FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172158
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ VOYAGES+ (FR)" tvg-logo="" group-title="FRANCE DÉCOUVERTE",ᴴᴰ VOYAGES+ (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/189939
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ Les Secrets de nos Régions (FR)" tvg-logo="https://i.imgur.com/PsE176K.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ Les Secrets de nos Régions (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/197147
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ Love Crime & History (FR)" tvg-logo="https://i.imgur.com/n9SAAhP.png" group-title="FRANCE DÉCOUVERTE",ᴴᴰ Love Crime & History (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/197146
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Un Si Grand Soleil HD" tvg-logo="https://i.imgur.com/HJUr9up.png" group-title="FRANCE DÉCOUVERTE",[FR] Un Si Grand Soleil HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208005
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Top Sci Fi (France) HD" tvg-logo="https://i.imgur.com/yRRBWbE.png" group-title="FRANCE DÉCOUVERTE",[FR] Top Sci Fi (France) HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208004
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Into Crime HD" tvg-logo="https://i.imgur.com/SkY2GxZ.png" group-title="FRANCE DÉCOUVERTE",[FR] Into Crime HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207991
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Enquetes de Choc HD" tvg-logo="https://i.imgur.com/pEHRRaF.png" group-title="FRANCE DÉCOUVERTE",[FR] Enquetes de Choc HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207984
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] BBC Earth HD" tvg-logo="https://i.imgur.com/LYTX4nC.png" group-title="FRANCE DÉCOUVERTE",[FR] BBC Earth HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207979
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tf1seriesfilms.fr" tvg-name="ᴴᴰ⁺ TF1 SERIES & FILMS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/4b/TF1_S%C3%A9ries_Films_logo_2020.svg/2560px-TF1_S%C3%A9ries_Films_logo_2020.svg.png" group-title="FRANCE CINEMA",ᴴᴰ⁺ TF1 SERIES & FILMS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8885
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tf1seriesfilms.fr" tvg-name="ᴴᴰ TF1 SERIES & FILMS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/4b/TF1_S%C3%A9ries_Films_logo_2020.svg/2560px-TF1_S%C3%A9ries_Films_logo_2020.svg.png" group-title="FRANCE CINEMA",ᴴᴰ TF1 SERIES & FILMS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8886
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="action.fr" tvg-name="ᴴᴰ⁺ ACTION (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/action-fr.png" group-title="FRANCE CINEMA",ᴴᴰ⁺ ACTION (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/426
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="action.fr" tvg-name="ˢᴰ ACTION (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/action-fr.png" group-title="FRANCE CINEMA",ˢᴰ ACTION (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10619
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CINÉ+ FESTIVAL (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/cine-plus-festival-fr.png" group-title="FRANCE CINEMA",ᴴᴰ CINÉ+ FESTIVAL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/160399
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cineplusfrisson.fr" tvg-name="ᴴᴰ CINE + FRISSON (FR)" tvg-logo="https://www.planetecsat.com/wp-content/uploads/2022/10/cfr.png" group-title="FRANCE CINEMA",ᴴᴰ CINE + FRISSON (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/687
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CINÉ+ FRISSON (C+) FR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/cine-plus-frisson-fr.png" group-title="FRANCE CINEMA",ᴴᴰ CINÉ+ FRISSON (C+) FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135813
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cineplusfrisson.fr" tvg-name="ˢᴰ CINE + FRISSON (FR)" tvg-logo="https://www.planetecsat.com/wp-content/uploads/2022/10/cfr.png" group-title="FRANCE CINEMA",ˢᴰ CINE + FRISSON (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/63823
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cineplusemotion.fr" tvg-name="ᴴᴰ CINE + EMOTION (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/cine-plus-emotion-fr.png" group-title="FRANCE CINEMA",ᴴᴰ CINE + EMOTION (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/354
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cineplusclassic.fr" tvg-name="ᴴᴰ CINE + CLASSIC (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/archive/f/f3/20130831083710%21Cin%C3%A9_Cin%C3%A9ma_Classic.png" group-title="FRANCE CINEMA",ᴴᴰ CINE + CLASSIC (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/689
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ CINÉ+ CLASSIC  (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/cine-plus-classic-fr.png" group-title="FRANCE CINEMA",ˢᴰ CINÉ+ CLASSIC  (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/160396
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cineplusamiz.fr" tvg-name="ᴴᴰ CINE + FAMILY (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Logo_Cin%C3%A9%2B_Famiz_2011.svg/2560px-Logo_Cin%C3%A9%2B_Famiz_2011.svg.png" group-title="FRANCE CINEMA",ᴴᴰ CINE + FAMILY (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/4905
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ CINÉ+ FAMILY (FR)" tvg-logo="https://i.imgur.com/DgIihNL.png" group-title="FRANCE CINEMA",ˢᴰ CINÉ+ FAMILY (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135814
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cineplusclub.fr" tvg-name="ᴴᴰ CINE+ CLUB (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/7/77/Cin%C3%A9Cin%C3%A9ma_Club_logo_2008.png" group-title="FRANCE CINEMA",ᴴᴰ CINE+ CLUB (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8921
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ OCS TV (FR)" tvg-logo="https://i.imgur.com/CCBnO9N.jpeg" group-title="FRANCE CINEMA",ᴴᴰ OCS TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/197152
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tcm.fr" tvg-name="ᴴᴰ TCM CINEMA (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/TCM_Cin%C3%A9ma_logo_2019.png" group-title="FRANCE CINEMA",ᴴᴰ TCM CINEMA (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/6106
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tcm.fr" tvg-name="ˢᴰ TCM CINEMA (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/TCM_Cin%C3%A9ma_logo_2019.png" group-title="FRANCE CINEMA",ˢᴰ TCM CINEMA (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/74550
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="syfy.fr" tvg-name="ᴴᴰ SYFY (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Syfy.svg/1024px-Syfy.svg.png" group-title="FRANCE CINEMA",ᴴᴰ SYFY (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/25811
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ˢᴰ SYFY (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/syfy-de.png" group-title="FRANCE CINEMA",ˢᴰ SYFY (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141331
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="13emerue.fr" tvg-name="ᴴᴰ⁺ 13EME RUE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/7/76/13e_rue_2010_%28logo%29.svg/2044px-13e_rue_2010_%28logo%29.svg.png" group-title="FRANCE CINEMA",ᴴᴰ⁺ 13EME RUE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/9638
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="13emerue.fr" tvg-name="ᴴᴰ 13EME RUE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/7/76/13e_rue_2010_%28logo%29.svg/2044px-13e_rue_2010_%28logo%29.svg.png" group-title="FRANCE CINEMA",ᴴᴰ 13EME RUE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/371
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="serieclub.fr" tvg-name="ᴴᴰ SERIE CLUB (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/68/Serie_club_2007_logo.svg/1280px-Serie_club_2007_logo.svg.png" group-title="FRANCE CINEMA",ᴴᴰ SERIE CLUB (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/425
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="serieclub.fr" tvg-name="ˢᴰ SERIE CLUB (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/68/Serie_club_2007_logo.svg/1280px-Serie_club_2007_logo.svg.png" group-title="FRANCE CINEMA",ˢᴰ SERIE CLUB (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/72314
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="comedycentral.fr" tvg-name="ᴴᴰ COMEDY CENTRAL (FR)" tvg-logo="https://logowik.com/content/uploads/images/comedy-central.jpg" group-title="FRANCE CINEMA",ᴴᴰ COMEDY CENTRAL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/38512
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="paramountchannel.fr" tvg-name="ᴴᴰ PARAMOUNT CHANNEL (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/1e/Paramount_Global.svg/1200px-Paramount_Global.svg.png" group-title="FRANCE CINEMA",ᴴᴰ PARAMOUNT CHANNEL (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/698
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="comedieplus.fr" tvg-name="ᴴᴰ COMEDIE+ (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3e/Com%C3%A9die%2B_logo_%C3%A0_l%27antenne.png" group-title="FRANCE CINEMA",ᴴᴰ COMEDIE+ (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/7314
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="lachaineparlementaire.fr" tvg-name="ᴴᴰ PARAMOUNT DECALE (FR)" tvg-logo="https://cdn.woopic.com/v1/AUTH_9ffb653181284b0abe5e45d7014095b2/boutique-tv/pc_decale_fdblc_1440@1x_6617f6587380e87e13179330.png" group-title="FRANCE CINEMA",ᴴᴰ PARAMOUNT DECALE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10560
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL PLAY 1 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/50/Canalplay.svg/1280px-Canalplay.svg.png" group-title="FRANCE CINEMA",ᴴᴰ CANAL PLAY 1 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/3740
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL PLAY 2 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/50/Canalplay.svg/1280px-Canalplay.svg.png" group-title="FRANCE CINEMA",ᴴᴰ CANAL PLAY 2 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/3739
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL PLAY 3 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/50/Canalplay.svg/1280px-Canalplay.svg.png" group-title="FRANCE CINEMA",ᴴᴰ CANAL PLAY 3 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/3738
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL PLAY 4 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/50/Canalplay.svg/1280px-Canalplay.svg.png" group-title="FRANCE CINEMA",ᴴᴰ CANAL PLAY 4 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/3737
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL PLAY 5 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/50/Canalplay.svg/1280px-Canalplay.svg.png" group-title="FRANCE CINEMA",ᴴᴰ CANAL PLAY 5 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/3736
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL PLAY 6 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/50/Canalplay.svg/1280px-Canalplay.svg.png" group-title="FRANCE CINEMA",ᴴᴰ CANAL PLAY 6 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/3735
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL PLAY 7 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/50/Canalplay.svg/1280px-Canalplay.svg.png" group-title="FRANCE CINEMA",ᴴᴰ CANAL PLAY 7 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/3734
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL PLAY 8 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/50/Canalplay.svg/1280px-Canalplay.svg.png" group-title="FRANCE CINEMA",ᴴᴰ CANAL PLAY 8 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/3733
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL PLAY 9 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/50/Canalplay.svg/1280px-Canalplay.svg.png" group-title="FRANCE CINEMA",ᴴᴰ CANAL PLAY 9 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/3732
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL PLAY 10 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/50/Canalplay.svg/1280px-Canalplay.svg.png" group-title="FRANCE CINEMA",ᴴᴰ CANAL PLAY 10 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/3731
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ A LA CARTE 1 (FR)" tvg-logo="https://c8.alamy.com/comp/2H8PP72/a-la-carte-text-on-red-grungy-round-vintage-stamp-2H8PP72.jpg" group-title="FRANCE CINEMA",ᴴᴰ A LA CARTE 1 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/436
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ A LA CARTE 2 (FR)" tvg-logo="https://c8.alamy.com/comp/2H8PP72/a-la-carte-text-on-red-grungy-round-vintage-stamp-2H8PP72.jpg" group-title="FRANCE CINEMA",ᴴᴰ A LA CARTE 2 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/434
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ A LA CARTE 3 (FR)" tvg-logo="https://c8.alamy.com/comp/2H8PP72/a-la-carte-text-on-red-grungy-round-vintage-stamp-2H8PP72.jpg" group-title="FRANCE CINEMA",ᴴᴰ A LA CARTE 3 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/433
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ A LA CARTE 4 (FR)" tvg-logo="https://c8.alamy.com/comp/2H8PP72/a-la-carte-text-on-red-grungy-round-vintage-stamp-2H8PP72.jpg" group-title="FRANCE CINEMA",ᴴᴰ A LA CARTE 4 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/432
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ A LA CARTE 5 (FR)" tvg-logo="https://c8.alamy.com/comp/2H8PP72/a-la-carte-text-on-red-grungy-round-vintage-stamp-2H8PP72.jpg" group-title="FRANCE CINEMA",ᴴᴰ A LA CARTE 5 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/431
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ A LA CARTE 6 (FR)" tvg-logo="https://c8.alamy.com/comp/2H8PP72/a-la-carte-text-on-red-grungy-round-vintage-stamp-2H8PP72.jpg" group-title="FRANCE CINEMA",ᴴᴰ A LA CARTE 6 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/430
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ A LA CARTE 7 (FR)" tvg-logo="https://c8.alamy.com/comp/2H8PP72/a-la-carte-text-on-red-grungy-round-vintage-stamp-2H8PP72.jpg" group-title="FRANCE CINEMA",ᴴᴰ A LA CARTE 7 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/429
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ A LA CARTE 8 (FR)" tvg-logo="https://c8.alamy.com/comp/2H8PP72/a-la-carte-text-on-red-grungy-round-vintage-stamp-2H8PP72.jpg" group-title="FRANCE CINEMA",ᴴᴰ A LA CARTE 8 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/428
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ A LA CARTE 9 (FR)" tvg-logo="https://c8.alamy.com/comp/2H8PP72/a-la-carte-text-on-red-grungy-round-vintage-stamp-2H8PP72.jpg" group-title="FRANCE CINEMA",ᴴᴰ A LA CARTE 9 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/427
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ A LA CARTE 10 (FR)" tvg-logo="https://c8.alamy.com/comp/2H8PP72/a-la-carte-text-on-red-grungy-round-vintage-stamp-2H8PP72.jpg" group-title="FRANCE CINEMA",ᴴᴰ A LA CARTE 10 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/435
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ MS Comedy (FR)" tvg-logo="" group-title="FRANCE CINEMA",ᴴᴰ MS Comedy (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/86339
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CINÉ WESTERN+ (FR)" tvg-logo="https://s9.gifyu.com/images/SZaKw.png" group-title="FRANCE CINEMA",ᴴᴰ CINÉ WESTERN+ (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141772
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ ⁽ˢ⁾ CINÉ+ OCS [FR-EN]" tvg-logo="https://i.imgur.com/bN0XAGF.png" group-title="FRANCE CINEMA",ᴴᴰ ⁽ˢ⁾ CINÉ+ OCS [FR-EN]
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/135811
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ RAKUTEN TV - THRILLER [LG] FR" tvg-logo="https://s9.gifyu.com/images/SZAFy.png" group-title="FRANCE CINEMA",ᴴᴰ RAKUTEN TV - THRILLER [LG] FR
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172618
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ RAKUTEN TV - FILMS FRANÇAIS [LG]" tvg-logo="https://s12.gifyu.com/images/SZAZv.png" group-title="FRANCE CINEMA",ᴴᴰ RAKUTEN TV - FILMS FRANÇAIS [LG]
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/172616
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CINE MAX (FR)" tvg-logo="" group-title="FRANCE CINEMA",ᴴᴰ CINE MAX (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/182516
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CHARLOTTE AUX FRAISES (FR)" tvg-logo="https://s10.gifyu.com/images/SYunP.png" group-title="FRANCE CINEMA",ᴴᴰ CHARLOTTE AUX FRAISES (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/183974
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="|FR| Rakuten TV Top Films ꜰʜᴅ" tvg-logo="https://i.imgur.com/vzK1QLn.png" group-title="FRANCE CINEMA",|FR| Rakuten TV Top Films ꜰʜᴅ
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/198646
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="|FR| Rakuten TV Romance ꜰʜᴅ" tvg-logo="https://i.imgur.com/DiADiTj.png" group-title="FRANCE CINEMA",|FR| Rakuten TV Romance ꜰʜᴅ
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/198645
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="|FR| Rakuten TV Crime ꜰʜᴅ" tvg-logo="https://i.imgur.com/x5Lthn8.png" group-title="FRANCE CINEMA",|FR| Rakuten TV Crime ꜰʜᴅ
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/198644
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="|FR| Rakuten TV Comédies ꜰʜᴅ" tvg-logo="https://i.imgur.com/1QM9dYR.png" group-title="FRANCE CINEMA",|FR| Rakuten TV Comédies ꜰʜᴅ
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/198643
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="|FR| Rakuten TV Action ꜰʜᴅ" tvg-logo="https://i.imgur.com/UftYdue.png" group-title="FRANCE CINEMA",|FR| Rakuten TV Action ꜰʜᴅ
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/198642
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Sony One - Séries Thriller HD" tvg-logo="https://i.imgur.com/fGKDT7Q.png" group-title="FRANCE CINEMA",[FR] Sony One - Séries Thriller HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208002
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Sony One - Séries Comédie HD" tvg-logo="https://i.imgur.com/NwTLNe2.png" group-title="FRANCE CINEMA",[FR] Sony One - Séries Comédie HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208001
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Sony One - Hits Comedie HD" tvg-logo="https://i.imgur.com/KIgNrp1.png" group-title="FRANCE CINEMA",[FR] Sony One - Hits Comedie HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/208000
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Sony One - Hits Action HD" tvg-logo="https://i.imgur.com/f8rGDW6.png" group-title="FRANCE CINEMA",[FR] Sony One - Hits Action HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207999
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR] Sony One - Blacklist HD" tvg-logo="https://i.imgur.com/7g3DjJ5.png" group-title="FRANCE CINEMA",FR] Sony One - Blacklist HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207998
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] Sony One - Favoris HD" tvg-logo="https://i.imgur.com/qeTDcmO.png" group-title="FRANCE CINEMA",[FR] Sony One - Favoris HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207997
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Canal Play Vitrine" tvg-logo="" group-title="FRANCE CINEMA",Canal Play Vitrine
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212464
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Pluto BBC Drama " tvg-logo="" group-title="FRANCE CINEMA",FR: Pluto BBC Drama 
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212463
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Pluto TV Inside" tvg-logo="" group-title="FRANCE CINEMA",FR: Pluto TV Inside
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212462
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Pluto TV Animaux" tvg-logo="" group-title="FRANCE CINEMA",FR: Pluto TV Animaux
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212461
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Pluto Tv Cine Accion" tvg-logo="" group-title="FRANCE CINEMA",Pluto Tv Cine Accion
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212460
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Pluto TV Kids Club" tvg-logo="" group-title="FRANCE CINEMA",FR: Pluto TV Kids Club
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212459
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="bfmtv.fr" tvg-name="ᴴᴰ BFM TV (FR)" tvg-logo="https://www.numerama.com/wp-content/uploads/2019/08/bfm-tv.jpg" group-title="FRANCE NEWS",ᴴᴰ BFM TV (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/4908
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: [-1H] BFM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/BFM_TV_logo.png/600px-BFM_TV_logo.png" group-title="FRANCE NEWS",FR: [-1H] BFM TV
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35137
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: [-5H] BFM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/BFM_TV_logo.png/600px-BFM_TV_logo.png" group-title="FRANCE NEWS",FR: [-5H] BFM TV
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35138
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="bfmparis.fr" tvg-name="ᴴᴰ BFM PARIS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Logo_BFM_Paris_2022.svg/2048px-Logo_BFM_Paris_2022.svg.png" group-title="FRANCE NEWS",ᴴᴰ BFM PARIS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/5604
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="bfmgrandlille.fr" tvg-name="ᴴᴰ BFM LILLE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Logo_BFM_Grand_Lille.svg/1200px-Logo_BFM_Grand_Lille.svg.png" group-title="FRANCE NEWS",ᴴᴰ BFM LILLE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/881
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="bfmbusiness.fr" tvg-name="ᴴᴰ BFM BUSINESS (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/bfm-business-fr.png" group-title="FRANCE NEWS",ᴴᴰ BFM BUSINESS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/7853
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="01tv.fr" tvg-name="ᴴᴰ BFM TECH & CO (FR)" tvg-logo="https://static.s-sfr.fr/techandcologo.png" group-title="FRANCE NEWS",ᴴᴰ BFM TECH & CO (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/98554
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ BFM ALPES (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Logo_BFM_DICI_2021.jpg/1200px-Logo_BFM_DICI_2021.jpg" group-title="FRANCE NEWS",ᴴᴰ BFM ALPES (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/66616
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="lci.fr" tvg-name="ᴴᴰ LCI (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/38/LCI_-_Logo_%28Ao%C3%BBt_2017%29.svg/1200px-LCI_-_Logo_%28Ao%C3%BBt_2017%29.svg.png" group-title="FRANCE NEWS",ᴴᴰ LCI (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/2894
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: [-5H] LCI" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/38/LCI_-_Logo_%28Ao%C3%BBt_2017%29.svg/1200px-LCI_-_Logo_%28Ao%C3%BBt_2017%29.svg.png" group-title="FRANCE NEWS",FR: [-5H] LCI
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35135
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: [-1H] LCI" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/38/LCI_-_Logo_%28Ao%C3%BBt_2017%29.svg/1200px-LCI_-_Logo_%28Ao%C3%BBt_2017%29.svg.png" group-title="FRANCE NEWS",FR: [-1H] LCI
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/35136
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cnews.fr" tvg-name="ᴴᴰ⁺ CNEWS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Canal_News_logo.svg/2560px-Canal_News_logo.svg.png" group-title="FRANCE NEWS",ᴴᴰ⁺ CNEWS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10613
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="cnews.fr" tvg-name="ˢᴰ CNEWS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Canal_News_logo.svg/2560px-Canal_News_logo.svg.png" group-title="FRANCE NEWS",ˢᴰ CNEWS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/41601
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="france24.fr" tvg-name="ᴴᴰ FRANCE 24 (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/2/24/Logos_FRANCE24_RVB_2013.svg/1200px-Logos_FRANCE24_RVB_2013.svg.png" group-title="FRANCE NEWS",ᴴᴰ FRANCE 24 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/341
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="franceinfo.fr" tvg-name="ᴴᴰ FRANCE INFO (FR)" tvg-logo="https://www.grizzli.paris/wp-content/uploads/2017/01/france-info.jpg" group-title="FRANCE NEWS",ᴴᴰ FRANCE INFO (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/683
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="i24news.fr" tvg-name="ᴴᴰ I24NEWS (FR)" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/29/82/66298291-dc81-241b-bb61-f0f54761fd7e/AppIcon-0-1x_U007epad-0-sRGB-85-220.png/1200x630wa.png" group-title="FRANCE NEWS",ᴴᴰ I24NEWS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10609
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="LCPHD" tvg-name="ᴴᴰ LCP (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/9/9c/LCP_Logo.svg/1280px-LCP_Logo.svg.png" group-title="FRANCE NEWS",ᴴᴰ LCP (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10611
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ EURONEWS FRANÇAIS (C+)" tvg-logo="https://s9.gifyu.com/images/SFbfL.png" group-title="FRANCE NEWS",ᴴᴰ EURONEWS FRANÇAIS (C+)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/184509
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="euronews.fr" tvg-name="ᴴᴰ EURONEWS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Euronews._2016_alternative_logo.png/800px-Euronews._2016_alternative_logo.png" group-title="FRANCE NEWS",ᴴᴰ EURONEWS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8588
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tv5mondeameriquelatineetcaraibes.fr" tvg-name="ᴴᴰ TV5 MONDE AMERIQUE LATINE (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/TV5_Monde.svg/2560px-TV5_Monde.svg.png" group-title="FRANCE NEWS",ᴴᴰ TV5 MONDE AMERIQUE LATINE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/7312
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tv5mondemaghreborien.fr" tvg-name="FR: TV5 MONDE ASIE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/TV5_Monde.svg/2560px-TV5_Monde.svg.png" group-title="FRANCE NEWS",FR: TV5 MONDE ASIE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8896
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tv5mondefrancebelgiquesuisse.fr" tvg-name="ᴴᴰ TV5 MONDE FBS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/TV5_Monde.svg/2560px-TV5_Monde.svg.png" group-title="FRANCE NEWS",ᴴᴰ TV5 MONDE FBS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/8897
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CGTNFR" tvg-name="ᴴᴰ CGTN FRANÇAIS (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/78/CGTN_-_fran%C3%A7ais.png" group-title="FRANCE NEWS",ᴴᴰ CGTN FRANÇAIS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/10601
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="tv5mondeeurope.fr" tvg-name="FR: TV5 MONDE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/TV5_Monde.svg/2560px-TV5_Monde.svg.png" group-title="FRANCE NEWS",FR: TV5 MONDE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/308
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: AFRICA NEWS" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/f/f8/Logo_africa_1.png" group-title="FRANCE NEWS",FR: AFRICA NEWS
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/67352
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ LA CHAÎNE MÉTÉO (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/la-chaine-meteo-fr.png" group-title="FRANCE NEWS",ᴴᴰ LA CHAÎNE MÉTÉO (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141139
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CNBC EUROPE (FR)" tvg-logo="" group-title="FRANCE NEWS",ᴴᴰ CNBC EUROPE (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141159
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ BFM 2 (FR)" tvg-logo="https://freebox.cdn.scw.iliad.fr/Logo_bfm2_noir_660x660_4bf758ac19.png" group-title="FRANCE NEWS",ᴴᴰ BFM 2 (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/170363
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: AFRICA 24" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-africa/channels-24-afr.png" group-title="FRANCE NEWS",FR: AFRICA 24
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141191
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ BBC WORLD NEWS (FR)" tvg-logo="https://s9.gifyu.com/images/SUdtE.png" group-title="FRANCE NEWS",ᴴᴰ BBC WORLD NEWS (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141202
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] CNN Headlines HD" tvg-logo="https://i.imgur.com/vS3h6eh.png" group-title="FRANCE NEWS",[FR] CNN Headlines HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207982
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] CNN HD" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/CNN_LT.png" group-title="FRANCE NEWS",[FR] CNN HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207981
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[FR] BFM Grands Reportages HD" tvg-logo="https://i.imgur.com/2G9rulc.png" group-title="FRANCE NEWS",[FR] BFM Grands Reportages HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/207980
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ʰᵈ CNEWS PRIME (FR)" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/CNewsPrime100x100.png" group-title="FRANCE NEWS",ʰᵈ CNEWS PRIME (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141148
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: France Info" tvg-logo="" group-title="FRANCE RADIO",FR: France Info
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212471
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: NRJ Radio" tvg-logo="" group-title="FRANCE RADIO",FR: NRJ Radio
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212468
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: France Culture" tvg-logo="" group-title="FRANCE RADIO",FR: France Culture
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212467
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: FG Radio" tvg-logo="" group-title="FRANCE RADIO",FR: FG Radio
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212466
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: NRJ Radio" tvg-logo="" group-title="FRANCE RADIO",FR: NRJ Radio
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212465
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Mouv" tvg-logo="" group-title="FRANCE RADIO",FR: Mouv
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212503
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Europe 2" tvg-logo="" group-title="FRANCE RADIO",FR: Europe 2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212482
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Europe 1" tvg-logo="" group-title="FRANCE RADIO",FR: Europe 1
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212479
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: France Maghreb2" tvg-logo="" group-title="FRANCE RADIO",FR: France Maghreb2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212476
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: FG Chic" tvg-logo="" group-title="FRANCE RADIO",FR: FG Chic
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212474
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: FG Chic" tvg-logo="" group-title="FRANCE RADIO",FR: FG Chic
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212472
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Oui FM" tvg-logo="" group-title="FRANCE RADIO",FR: Oui FM
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212502
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Alouette" tvg-logo="" group-title="FRANCE RADIO",FR: Alouette
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212501
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: TSF Jazz" tvg-logo="" group-title="FRANCE RADIO",FR: TSF Jazz
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212500
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Rfi" tvg-logo="" group-title="FRANCE RADIO",FR: Rfi
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212499
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Jazz Radio" tvg-logo="" group-title="FRANCE RADIO",FR: Jazz Radio
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212498
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Nostalgie Funk" tvg-logo="" group-title="FRANCE RADIO",FR: Nostalgie Funk
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212497
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Rire Et Chansons" tvg-logo="" group-title="FRANCE RADIO",FR: Rire Et Chansons
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212496
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Free Dom" tvg-logo="" group-title="FRANCE RADIO",FR: Free Dom
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212495
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Urban Hit" tvg-logo="" group-title="FRANCE RADIO",FR: Urban Hit
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212494
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Skyrock Klassiks" tvg-logo="" group-title="FRANCE RADIO",FR: Skyrock Klassiks
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212493
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: RMC Radio" tvg-logo="" group-title="FRANCE RADIO",FR: RMC Radio
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212492
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Beur FM" tvg-logo="" group-title="FRANCE RADIO",FR: Beur FM
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212491
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Beur FM" tvg-logo="" group-title="FRANCE RADIO",FR: Beur FM
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212490
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Voltage" tvg-logo="" group-title="FRANCE RADIO",FR: Voltage
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212489
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Voltage" tvg-logo="" group-title="FRANCE RADIO",FR: Voltage
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212488
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Skyrock" tvg-logo="" group-title="FRANCE RADIO",FR: Skyrock
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212487
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Skyrock" tvg-logo="" group-title="FRANCE RADIO",FR: Skyrock
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212486
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Cherie FM" tvg-logo="" group-title="FRANCE RADIO",FR: Cherie FM
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212485
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Cherie FM" tvg-logo="" group-title="FRANCE RADIO",FR: Cherie FM
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212484
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Europe 2" tvg-logo="" group-title="FRANCE RADIO",FR: Europe 2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212483
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: France Inter" tvg-logo="" group-title="FRANCE RADIO",FR: France Inter
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212481
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Europe 1" tvg-logo="" group-title="FRANCE RADIO",FR: Europe 1
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212480
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: France Inter" tvg-logo="" group-title="FRANCE RADIO",FR: France Inter
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212478
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: France Maghreb2" tvg-logo="" group-title="FRANCE RADIO",FR: France Maghreb2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212477
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: ANTINEA RADIO" tvg-logo="" group-title="FRANCE RADIO",FR: ANTINEA RADIO
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212475
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: Antinea Radio" tvg-logo="" group-title="FRANCE RADIO",FR: Antinea Radio
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212473
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="France Info" tvg-logo="" group-title="FRANCE RADIO",France Info
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212470
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: France Culture" tvg-logo="" group-title="FRANCE RADIO",FR: France Culture
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212469
