@@ -10,9 +10,8 @@ The same link can be added on several devices. How many can stream
 at the same time depends on the provider account's connection limit,
 not on GitHub.
 
-Expiry: these links are scheduled for deletion on 13 December 2027
-(1 year from 13 December 2026). Delete this repository or the .m3u
-files at any time to stop the links earlier.
+Expiry: none. These links do not expire. Delete this repository or
+the .m3u files at any time to stop the links.
 
 Personal use only. The playlists contain account-specific stream
 URLs — do not share this repository publicly.
